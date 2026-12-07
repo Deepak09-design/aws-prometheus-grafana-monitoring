@@ -1,201 +1,111 @@
-# AWS Infrastructure Monitoring & Alerting with Prometheus and Grafana
+# AWS Prometheus & Grafana Monitoring and Alerting
 
-![AWS](https://img.shields.io/badge/AWS-EC2-orange?logo=amazonaws)
-![Prometheus](https://img.shields.io/badge/Monitoring-Prometheus-E6522C?logo=prometheus)
-![Grafana](https://img.shields.io/badge/Dashboard-Grafana-F46800?logo=grafana)
-![Alertmanager](https://img.shields.io/badge/Alerting-Alertmanager-red)
-![Linux](https://img.shields.io/badge/OS-Ubuntu-E95420?logo=ubuntu)
-![Status](https://img.shields.io/badge/Project-Completed-success)
+<p align="center">
+  <strong>Real-Time Infrastructure Monitoring | Metrics Collection | Automated Alerting</strong>
+</p>
 
-A hands-on AWS infrastructure monitoring and alerting project using **Amazon EC2, Ubuntu, Prometheus, Node Exporter, Grafana, Alertmanager, and Slack**.
+<p align="center">
+  AWS EC2 • Prometheus • Grafana • Node Exporter • Alertmanager • Slack
+</p>
 
-This project demonstrates centralized Linux server monitoring, metrics collection, dashboard visualization, alert rule configuration, and Slack notification integration.
+## 🌐 Interactive Project Poster
 
----
+Explore the visual project presentation:
 
-## Project Overview
+[**View AWS Monitoring & Alerting Poster**](docs/AWS%20Monitoring%20%26%20Alerting%20Poster.html)
 
-Monitoring infrastructure is essential for maintaining server availability, performance, and reliability.
+## 📌 Project Overview
 
-This project uses two Ubuntu EC2 instances to build a centralized monitoring environment. The solution collects system metrics, evaluates alert conditions, visualizes infrastructure performance, and delivers notifications through Slack.
+This project implements an infrastructure monitoring and alerting solution using AWS EC2, Prometheus, Grafana, Node Exporter and Alertmanager.
 
-## Architecture
+Two EC2 instances are used:
+- Application Server – monitored Linux application server.
+- Monitoring Server – runs Prometheus, Grafana and Alertmanager.
 
-```mermaid
-flowchart TB
-    subgraph AWS["AWS Cloud"]
-        subgraph APP["Application / Target EC2"]
-            SYS["Linux System Metrics"]
-            NE1["Node Exporter"]
-            SYS --> NE1
-        end
+The solution collects system metrics, visualizes infrastructure health and routes configured alerts to Slack.
 
-        subgraph MON["Monitoring EC2"]
-            PROM["Prometheus"]
-            GRAF["Grafana"]
-            AM["Alertmanager"]
-            RULES["Prometheus Alert Rules"]
-            NE2["Node Exporter"]
-            NE2 --> PROM
-            PROM --> RULES
-            PROM --> GRAF
-            RULES --> AM
-        end
+## 🏗️ Architecture
 
-        NE1 -->|"Metrics Scraping"| PROM
-    end
-
-    AM -->|"Notifications"| SLACK["Slack Channel"]
-    USER["Administrator"] --> GRAF
+```text
+             AWS CLOUD
+                 |
+       ---------------------
+       |                   |
+ Application EC2      Monitoring EC2
+       |                   |
+ Node Exporter        Node Exporter
+       |                   |
+       +-------> Prometheus
+                     |
+              Alert Evaluation
+                 /       \
+             Grafana   Alertmanager
+                           |
+                         Slack
 ```
 
-For more detail, see [Architecture Documentation](documentation/architecture.md).
-
-## Technologies Used
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
 | AWS EC2 | Cloud infrastructure |
-| Ubuntu Linux | Operating system |
-| Node Exporter | System metrics collection |
-| Prometheus | Metrics scraping and alert evaluation |
+| Ubuntu Linux | Server operating system |
+| Node Exporter | System metrics exporter |
+| Prometheus | Metrics collection and alert evaluation |
 | Grafana | Monitoring dashboards |
-| Alertmanager | Alert management and routing |
+| Alertmanager | Alert routing and management |
 | Slack | Alert notifications |
-| Git | Version control |
-| GitHub | Source code and documentation |
 
-## Infrastructure Setup
+## 🚨 Configured Alert Rules
 
-The project uses two Ubuntu EC2 instances.
+| Alert | Condition |
+|---|---|
+| HighCPUUsage | CPU utilization above 80% |
+| HighMemoryUsage | Memory utilization above 85% |
+| HighDiskUsage | Disk utilization above 85% |
+| EC2ServerDown | Monitoring target unavailable |
 
-### Application / Target EC2
-- Ubuntu Linux server
-- Node Exporter installed
-- Exposes system metrics
-- Monitored by the Prometheus server
+## 📸 Project Screenshots
 
-### Monitoring EC2
-- Ubuntu Linux server
-- Prometheus
-- Grafana
-- Alertmanager
-- Node Exporter
-
-This instance acts as the centralized monitoring server.
-
-## Monitoring Features
-
-- CPU utilization monitoring
-- Memory utilization monitoring
-- Disk utilization monitoring
-- Monitoring target availability
-- Centralized Grafana dashboard
-- Prometheus alert rule evaluation
-- Alertmanager notification routing
-- Slack alert integration
-
-## Prometheus Alert Rules
-
-| Alert Name | Condition | Description |
-|---|---|---|
-| HighCPUUsage | CPU usage above 80% | Detects high CPU utilization |
-| HighMemoryUsage | Memory usage above 85% | Detects high memory utilization |
-| HighDiskUsage | Disk usage above 85% | Detects high disk utilization |
-| EC2ServerDown | Target unavailable | Detects an unavailable monitoring target |
-
-Prometheus evaluates the configured alert conditions and sends matching alerts to Alertmanager. Actual firing depends on the expression, evaluation interval, and any configured `for` duration.
-
-## Project Screenshots
-
-### 1. Prometheus Alert Rules
+### Prometheus Alert Rules
 ![Prometheus Alert Rules](screenshots/01-prometheus-alert-rules.png)
 
-### 2. Prometheus High CPU Alert
-Example of the `HighCPUUsage` alert in a pending state during testing.
+### High CPU Alert
+![Prometheus CPU Alert](screenshots/02-prometheus-high-cpu-pending.png)
 
-![Prometheus High CPU Alert](screenshots/02-prometheus-high-cpu-pending.png)
-
-### 3. Grafana Monitoring Dashboard
+### Grafana Dashboard
 ![Grafana Dashboard](screenshots/03-grafana-node-exporter-dashboard.png)
 
-### 4. Slack Alert Notifications
+### Slack Notifications
 ![Slack Notifications](screenshots/04-slack-alert-notifications.png)
 
-### 5. AWS EC2 Instances
+### AWS EC2 Instances
 ![AWS EC2 Instances](screenshots/05-aws-ec2-instances.png)
 
-*Screenshots were captured during different testing stages and represent their respective states at the time of capture.*
+## 📚 Documentation
 
-## Implementation Workflow
+- [Architecture Documentation](documentation/architecture.md)
+- [HTML Project Poster](docs/AWS%20Monitoring%20%26%20Alerting%20Poster.html)
 
-1. Created Ubuntu EC2 instances in AWS.
-2. Installed Node Exporter on the monitored instances.
-3. Installed and configured Prometheus.
-4. Added Node Exporter targets to Prometheus.
-5. Configured Prometheus alerting rules.
-6. Installed Grafana.
-7. Configured Prometheus as the Grafana data source.
-8. Created monitoring dashboards.
-9. Configured Alertmanager.
-10. Integrated Alertmanager with Slack.
-11. Tested monitoring targets, alert evaluation, and notification delivery.
+## 🎯 Skills Demonstrated
 
-## Repository Structure
-
-```text
-aws-prometheus-grafana-monitoring/
-├── screenshots/
-│   ├── 01-prometheus-alert-rules.png
-│   ├── 02-prometheus-high-cpu-pending.png
-│   ├── 03-grafana-node-exporter-dashboard.png
-│   ├── 04-slack-alert-notifications.png
-│   └── 05-aws-ec2-instances.png
-├── documentation/
-│   └── architecture.md
-├── .gitignore
-└── README.md
-```
-
-## Key Learning Outcomes
-
-- AWS EC2 provisioning and management
+- AWS EC2 infrastructure management
 - Linux server administration
-- Prometheus configuration and metrics collection
-- Node Exporter installation and configuration
-- Grafana dashboard creation
-- Prometheus alert rule configuration
-- Alertmanager setup and notification routing
-- Slack integration for monitoring alerts
-- Infrastructure troubleshooting and monitoring
+- Prometheus configuration
+- Node Exporter integration
+- Grafana dashboard monitoring
+- Alertmanager configuration
+- Slack notification integration
+- Infrastructure troubleshooting
 
-## Security Best Practices
-
-- Restrict monitoring ports through AWS Security Groups.
-- Allow Node Exporter access only from trusted monitoring servers.
-- Avoid exposing monitoring interfaces publicly without authentication.
-- Store Slack webhook URLs securely.
-- Never commit passwords, tokens, or secrets to GitHub.
-- Follow least-privilege access principles.
-
-## Future Enhancements
-
-- AWS CloudWatch integration
-- Terraform-based infrastructure provisioning
-- Centralized log monitoring
-- Application-level monitoring
-- HTTPS and authentication for monitoring interfaces
-- Advanced alert routing and notification policies
-
-## Author
+## 👨‍💻 Author
 
 **Deepak Gouda**
 
-Aspiring AWS Cloud & DevOps Engineer
+DevOps | AWS Cloud | Infrastructure Monitoring
 
-- GitHub: [Deepak09-design](https://github.com/Deepak09-design)
-- LinkedIn: [Deepak Gouda](https://www.linkedin.com/in/deepak-gouda-38805731a/)
+GitHub: [Deepak09-design](https://github.com/Deepak09-design)
 
 ---
 
-**Project Focus:** AWS | EC2 | Linux | Prometheus | Grafana | Node Exporter | Alertmanager | Slack | Infrastructure Monitoring
+Built as a hands-on AWS Cloud and DevOps monitoring project.
