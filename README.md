@@ -1,155 +1,138 @@
-# ☁️ AWS Infrastructure Monitoring & Alerting with Prometheus and Grafana
+# ☁️ AWS Infrastructure Monitoring & Alerting
 
-<p align="center">
-  <strong>AWS Cloud • Linux Monitoring • Metrics Visualization • Automated Alerting</strong>
-</p>
+### Centralized Linux Server Monitoring with Prometheus, Grafana & Alertmanager
 
-<p align="center">
-  <a href="https://deepak09-design.github.io/aws-prometheus-grafana-monitoring/">
-    <img src="https://img.shields.io/badge/🚀_LIVE_PROJECT-View_Animated_Poster-orange?style=for-the-badge" alt="Live Project Poster">
-  </a>
-  <a href="https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring">
-    <img src="https://img.shields.io/badge/GITHUB-View_Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
-  </a>
-</p>
+\<p align="center">   \<strong>MONITOR • VISUALIZE • DETECT • NOTIFY\</strong> \</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-EC2-orange?style=flat-square&logo=amazonaws" alt="AWS">
-  <img src="https://img.shields.io/badge/Linux-Ubuntu-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Prometheus-Monitoring-E6522C?style=flat-square&logo=prometheus" alt="Prometheus">
-  <img src="https://img.shields.io/badge/Grafana-Dashboards-F46800?style=flat-square&logo=grafana" alt="Grafana">
-  <img src="https://img.shields.io/badge/Alertmanager-Alert_Routing-red?style=flat-square" alt="Alertmanager">
-  <img src="https://img.shields.io/badge/Slack-Notifications-4A154B?style=flat-square&logo=slack" alt="Slack">
-</p>
+\<p align="center">   \<a href="[https://deepak09-design.github.io/aws-prometheus-grafana-monitoring/](https://deepak09-design.github.io/aws-prometheus-grafana-monitoring/)">     \<img src="[https://img.shields.io/badge/🚀\_LIVE_PROJECT-View_Animated_Poster-orange?style=for-the-badge](https://img.shields.io/badge/🚀_LIVE_PROJECT-View_Animated_Poster-orange?style=for-the-badge)" alt="Live Project">   \</a>   \<a href="[https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring)">     \<img src="[https://img.shields.io/badge/GITHUB-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GITHUB-Source_Code-181717?style=for-the-badge\&logo=github)" alt="GitHub">   \</a> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/AWS-EC2-orange?style=flat-square&logo=amazonaws](https://img.shields.io/badge/AWS-EC2-orange?style=flat-square\&logo=amazonaws)" alt="AWS">   \<img src="[https://img.shields.io/badge/Linux-Ubuntu-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-Ubuntu-FCC624?style=flat-square\&logo=linux\&logoColor=black)" alt="Linux">   \<img src="[https://img.shields.io/badge/Prometheus-Monitoring-E6522C?style=flat-square&logo=prometheus](https://img.shields.io/badge/Prometheus-Monitoring-E6522C?style=flat-square\&logo=prometheus)" alt="Prometheus">   \<img src="[https://img.shields.io/badge/Grafana-Dashboards-F46800?style=flat-square&logo=grafana](https://img.shields.io/badge/Grafana-Dashboards-F46800?style=flat-square\&logo=grafana)" alt="Grafana">   \<img src="[https://img.shields.io/badge/Alertmanager-Alert_Routing-red?style=flat-square](https://img.shields.io/badge/Alertmanager-Alert_Routing-red?style=flat-square)" alt="Alertmanager">   \<img src="[https://img.shields.io/badge/Slack-Notifications-4A154B?style=flat-square&logo=slack](https://img.shields.io/badge/Slack-Notifications-4A154B?style=flat-square\&logo=slack)" alt="Slack"> \</p>
 
 ---
 
-## 📌 Project Overview
+## 🚀 Project Overview
 
-This project demonstrates a centralized infrastructure monitoring and alerting solution built using **AWS EC2, Prometheus, Grafana, Node Exporter and Alertmanager**.
+A hands-on **AWS infrastructure monitoring and alerting project** designed to monitor Linux server performance using open-source observability tools.
 
-The environment uses two EC2 instances to separate the application workload from the monitoring stack.
+The solution uses two Amazon EC2 instances to separate the application workload from the monitoring environment.
 
-The objective is to collect Linux server metrics, visualize infrastructure performance, evaluate alert conditions and route notifications to Slack.
+**Prometheus** collects and evaluates metrics, **Grafana** visualizes infrastructure performance, and **Alertmanager** handles alert routing to Slack.
 
-### ✨ Key Highlights
-
-- Two-instance AWS EC2 monitoring architecture.
-- Linux system metrics collection using Node Exporter.
-- Prometheus-based metrics scraping and alert evaluation.
-- Grafana dashboards for infrastructure visibility.
-- Alertmanager for alert routing.
-- Slack notification workflow for monitoring alerts.
-- PromQL-based CPU utilization alert example.
+The project demonstrates how cloud infrastructure can be monitored through centralized metrics collection, dashboards and alert notifications.
 
 ## 🌐 Live Project Presentation
 
-<p align="center">
-  <a href="https://deepak09-design.github.io/aws-prometheus-grafana-monitoring/">
-    <img src="https://img.shields.io/badge/OPEN-Live_Animated_Monitoring_Poster-orange?style=for-the-badge" alt="Open Live Poster">
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://deepak09-design.github.io/aws-prometheus-grafana-monitoring/](https://deepak09-design.github.io/aws-prometheus-grafana-monitoring/)">
+&#x20;   \<img src="[https://img.shields.io/badge/OPEN_LIVE_ANIMATED_POSTER-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/OPEN_LIVE_ANIMATED_POSTER-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)" alt="Open Live Poster">
+&#x20; \</a>
+\</p>
 
-The animated HTML poster presents the project architecture, monitoring pipeline, illustrative infrastructure metrics and an example alert notification.
+Explore the animated HTML presentation for an overview of the architecture, monitoring pipeline and alerting concept.
 
-> **Note:** Animated metric values and the Slack notification shown in the poster are illustrative demonstrations. They are not a live feed from AWS or proof of a real notification delivery.
+> **Note:** The animated metrics and notification shown in the poster are illustrative visual examples, not a live telemetry feed or proof of real-time alert delivery.
 
 ---
 
-## 🏗️ System Architecture
+## 🏗️ Infrastructure Architecture
 
-The infrastructure is divided into two EC2 instances.
+The monitoring environment is organized across two EC2 instances.
 
-| Instance | Components | Responsibility |
-|---|---|---|
-| Application Server | Linux, Node Exporter | Exposes server performance metrics |
-| Monitoring Server | Prometheus, Grafana, Alertmanager | Collects, visualizes and routes monitoring alerts |
+| Infrastructure     | Components                        | Responsibility                                    |
+| ------------------ | --------------------------------- | ------------------------------------------------- |
+| Application Server | Linux, Node Exporter              | Exposes system performance metrics                |
+| Monitoring Server  | Prometheus, Grafana, Alertmanager | Collects, visualizes and routes monitoring alerts |
 
 ### Architecture Diagram
 
 ```mermaid
 flowchart TB
-    subgraph AWS["AWS Cloud Infrastructure"]
-        APP["Application EC2 Instance<br/>Linux / Ubuntu"]
-        NE["Node Exporter<br/>Port 9100"]
-
-        subgraph MON["Monitoring EC2 Instance"]
-            PROM["Prometheus<br/>Port 9090"]
-            GRAF["Grafana<br/>Port 3000"]
-            AM["Alertmanager<br/>Port 9093"]
+    subgraph AWS["☁️ AWS CLOUD"]
+        subgraph APP["APPLICATION EC2"]
+            LINUX["Linux / Ubuntu"]
+            NODE["Node Exporter<br/>:9100"]
+            LINUX --> NODE
         end
 
-        APP --> NE
-        NE -->|"Metrics Scraping"| PROM
-        PROM -->|"Prometheus Data Source"| GRAF
-        PROM -->|"Alert Rules"| AM
+        subgraph MON["MONITORING EC2"]
+            PROM["Prometheus<br/>:9090"]
+            GRAF["Grafana<br/>:3000"]
+            ALERT["Alertmanager<br/>:9093"]
+
+            PROM --> GRAF
+            PROM --> ALERT
+        end
+
+        NODE -->|"Metrics Scraping"| PROM
     end
 
-    AM -->|"Alert Notifications"| SLACK["Slack Channel"]
+    ALERT -->|"Alert Notifications"| SLACK["Slack Channel"]
 ```
 
-## ⚙️ How the Monitoring Pipeline Works
+## ⚙️ Monitoring Workflow
 
-1. **Node Exporter** collects Linux system metrics from the application server.
-2. **Prometheus** periodically scrapes metrics from the configured Node Exporter target.
-3. **Prometheus TSDB** stores collected metrics as time-series data.
-4. **Grafana** queries Prometheus and displays infrastructure metrics in dashboards.
-5. **Prometheus Alert Rules** evaluate configured monitoring conditions.
-6. **Alertmanager** receives firing alerts and handles alert routing.
-7. **Slack** receives notifications through the configured integration.
+| Step | Component       | Operation                                                 |
+| ---: | --------------- | --------------------------------------------------------- |
+|   01 | Node Exporter   | Exposes Linux system metrics                              |
+|   02 | Prometheus      | Scrapes configured monitoring targets                     |
+|   03 | Prometheus TSDB | Stores time-series metrics                                |
+|   04 | Grafana         | Queries Prometheus and displays dashboards                |
+|   05 | Alert Rules     | Evaluates configured monitoring conditions                |
+|   06 | Alertmanager    | Receives and routes firing alerts                         |
+|   07 | Slack           | Receives notifications through the configured integration |
 
 ---
 
-## 📸 Project Implementation Screenshots
+## 📸 Project Screenshots
 
-The following screenshots document the monitoring environment and its key components.
+Screenshots documenting the infrastructure and monitoring implementation.
 
 ### 01 — AWS EC2 Infrastructure
 
-![AWS EC2 Instances](screenshots/05-aws-ec2-instances.png)
 
-*Two EC2 instances supporting the application and monitoring architecture.*
+
+*Two EC2 instances for application and monitoring workloads.*
 
 ### 02 — Prometheus Alert Rules
 
-![Prometheus Alert Rules](screenshots/01-prometheus-alert-rules.png)
 
-*Configured alert rules for infrastructure monitoring.*
+
+*Prometheus alert rule configuration.*
 
 ### 03 — Prometheus CPU Alert
 
-![Prometheus CPU Alert](screenshots/02-prometheus-high-cpu-pending.png)
 
-*Prometheus alert evaluation and high CPU alert state.*
+
+*Prometheus alert evaluation and CPU alert state.*
 
 ### 04 — Grafana Monitoring Dashboard
 
-![Grafana Node Exporter Dashboard](screenshots/03-grafana-node-exporter-dashboard.png)
 
-*Infrastructure metrics visualized through Grafana.*
+
+*Infrastructure metrics visualized using Grafana.*
 
 ### 05 — Slack Alert Notifications
 
-![Slack Alert Notifications](screenshots/04-slack-alert-notifications.png)
+
 
 *Slack notification view for monitoring alerts.*
 
 ---
 
-## 🚨 Alerting and PromQL
+## 🚨 Alerting & PromQL
 
-The project covers the following alert categories:
+The monitoring solution covers these alert categories:
 
-| Alert Name | Monitoring Purpose |
-|---|---|
-| `HighCPUUsage` | Identifies high CPU utilization |
-| `HighMemoryUsage` | Identifies high memory utilization |
-| `HighDiskUsage` | Identifies high disk utilization |
-| `EC2ServerDown` | Detects an unavailable monitoring target |
+| Alert Name        | Monitoring Objective                  |
+| ----------------- | ------------------------------------- |
+| `HighCPUUsage`    | Detect high CPU utilization           |
+| `HighMemoryUsage` | Monitor memory utilization            |
+| `HighDiskUsage`   | Monitor disk utilization              |
+| `EC2ServerDown`   | Detect unavailable monitoring targets |
 
-### Example: High CPU Usage Alert
+### Example: High CPU Utilization
 
-The following PromQL expression calculates CPU utilization using idle CPU time and checks whether it exceeds 85%.
+The following PromQL expression calculates CPU utilization based on idle CPU time and checks whether it exceeds 85%.
 
 ```promql
 100 - avg(rate(node_cpu_seconds_total{mode="idle"}[5m])) * 100 > 85
@@ -161,49 +144,49 @@ Example alert duration:
 for: 2m
 ```
 
-This means the condition must remain true for two minutes before the alert becomes firing, subject to the complete rule configuration.
+The condition must remain true for the configured duration before the alert transitions to firing.
 
 ---
 
-## 🔌 Important Network Ports
+## 🔌 Network Ports
 
-| Port | Service | Purpose |
-|---:|---|---|
-| 22 | SSH | Linux server administration |
-| 9100 | Node Exporter | Exposes system metrics |
-| 9090 | Prometheus | Metrics collection and query interface |
-| 3000 | Grafana | Monitoring dashboards |
-| 9093 | Alertmanager | Alert management interface |
+| Port | Service       | Purpose                         |
+| ---: | ------------- | ------------------------------- |
+|   22 | SSH           | Remote server administration    |
+| 9100 | Node Exporter | Linux metrics endpoint          |
+| 9090 | Prometheus    | Metrics collection and querying |
+| 3000 | Grafana       | Monitoring dashboards           |
+| 9093 | Alertmanager  | Alert management                |
 
-**Security:** Monitoring ports should only be accessible from required trusted sources. Avoid exposing monitoring interfaces publicly without appropriate access controls.
+**Security best practice:** Restrict access to monitoring ports using AWS Security Groups. Expose only the services and sources that are required.
 
 ---
 
 ## 🧰 Technology Stack
 
-| Technology | Role in the Project |
-|---|---|
-| AWS EC2 | Cloud-based virtual servers |
-| Linux / Ubuntu | Server operating system |
-| Node Exporter | System metrics exporter |
-| Prometheus | Metrics collection and alert evaluation |
-| PromQL | Metrics query and alert expressions |
-| Grafana | Metrics visualization and dashboards |
-| Alertmanager | Alert grouping and routing |
-| Slack | Alert notification destination |
-| Git & GitHub | Source control and project hosting |
-| HTML, CSS & JavaScript | Animated project presentation |
+| Technology             | Usage                                  |
+| ---------------------- | -------------------------------------- |
+| Amazon EC2             | Cloud infrastructure                   |
+| Linux / Ubuntu         | Server administration                  |
+| Node Exporter          | System metrics collection              |
+| Prometheus             | Metrics scraping and alert evaluation  |
+| PromQL                 | Metrics queries and alert expressions  |
+| Grafana                | Dashboards and visualization           |
+| Alertmanager           | Alert routing and management           |
+| Slack                  | Notification destination               |
+| Git & GitHub           | Version control and repository hosting |
+| HTML, CSS & JavaScript | Animated project presentation          |
 
 ---
 
-## 🔐 Security and Monitoring Considerations
+## 🔐 Security Considerations
 
 - Restrict SSH access to trusted IP addresses.
-- Apply least-privilege access wherever possible.
-- Limit monitoring ports to required sources.
-- Protect Grafana and Prometheus interfaces with appropriate access controls.
-- Do not commit AWS credentials, private keys, webhook URLs or other secrets.
-- Prefer private networking for communication between monitoring components.
+- Use least-privilege access wherever possible.
+- Limit monitoring ports to authorized sources.
+- Protect Grafana, Prometheus and Alertmanager interfaces.
+- Never commit AWS credentials, private keys or Slack webhook URLs.
+- Prefer private networking for communication between infrastructure components.
 
 ---
 
@@ -213,12 +196,12 @@ This means the condition must remain true for two minutes before the alert becom
 aws-prometheus-grafana-monitoring/
 │
 ├── README.md
+├── .gitignore
 │
 ├── docs/
 │   └── index.html
 │
 ├── documentation/
-│   └── architecture.md
 │
 ├── prometheus/
 │
@@ -238,36 +221,26 @@ aws-prometheus-grafana-monitoring/
 
 ## 🎯 Skills Demonstrated
 
-- AWS EC2 infrastructure setup and administration
-- Linux server monitoring and troubleshooting
-- Node Exporter installation and metrics collection
+- AWS EC2 infrastructure management
+- Linux administration and monitoring
+- Node Exporter metrics collection
 - Prometheus configuration and target monitoring
-- PromQL queries and alert rule configuration
-- Grafana data source integration and dashboards
-- Alertmanager configuration and notification routing
-- Slack alert integration
-- Monitoring architecture and infrastructure visibility
-- Git, GitHub and technical documentation
+- PromQL queries and alert rule concepts
+- Grafana dashboards and visualization
+- Alertmanager alert routing
+- Slack notification integration
+- Cloud monitoring architecture
+- Infrastructure troubleshooting
+- Git and GitHub documentation
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 About the Author
 
-**Deepak Gouda**
+\<p align="center">   \<strong>DEEPAK GOUDA\</strong>   \<br>   AWS Cloud | Linux | DevOps | Infrastructure Monitoring   \<br>   Hyderabad, India \</p>
 
-Cloud & DevOps Projects | AWS | Linux | Terraform | Monitoring
+\<p align="center">   \<a href="[https://github.com/Deepak09-design](https://github.com/Deepak09-design)">     \<img src="[https://img.shields.io/badge/GitHub-Deepak09--design-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Deepak09--design-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile">   \</a>   \<a href="[https://www.linkedin.com/in/deepak-gouda-38805731a/](https://www.linkedin.com/in/deepak-gouda-38805731a/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn Profile">   \</a> \</p>
 
-📍 Hyderabad, India
+\<p align="center">   \<strong>Building practical cloud projects. Learning through implementation. Growing with DevOps.\</strong> \</p>
 
-- **GitHub:** [Deepak09-design](https://github.com/Deepak09-design)
-- **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/deepak-gouda-38805731a/)
-- **Project Repository:** [AWS Prometheus Grafana Monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring)
-- **Live Project Poster:** [View Project](https://deepak09-design.github.io/aws-prometheus-grafana-monitoring/)
-
----
-
-<p align="center">
-  <strong>Built with AWS, Prometheus, Grafana and open-source monitoring tools.</strong>
-  <br>
-  <sub>Learning by building. Monitoring with visibility. Improving through automation.</sub>
-</p>
+\<p align="center">   ⭐ If you find this project useful, consider giving the repository a star! \</p>
